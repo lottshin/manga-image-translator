@@ -1,0 +1,327 @@
+{
+  "page": "page.png",
+  "size": [
+    1200,
+    1694
+  ],
+  "title": "Pepper & Carrot, 第6集《魔药大赛》第2页",
+  "regions": [
+    {
+      "id": "ep06p02-01",
+      "text": "!!!",
+      "quad": [
+        [
+          316,
+          318
+        ],
+        [
+          376,
+          318
+        ],
+        [
+          376,
+          361
+        ],
+        [
+          316,
+          361
+        ]
+      ],
+      "bbox": [
+        316,
+        318,
+        377,
+        362
+      ],
+      "direction": "h",
+      "style": "exclamation"
+    },
+    {
+      "id": "ep06p02-02",
+      "text": "萝卜头！",
+      "quad": [
+        [
+          416,
+          877
+        ],
+        [
+          511,
+          877
+        ],
+        [
+          511,
+          903
+        ],
+        [
+          416,
+          903
+        ]
+      ],
+      "bbox": [
+        416,
+        877,
+        512,
+        904
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-03",
+      "text": "你能想到带我去大赛现",
+      "quad": [
+        [
+          347,
+          906
+        ],
+        [
+          587,
+          906
+        ],
+        [
+          587,
+          932
+        ],
+        [
+          347,
+          932
+        ]
+      ],
+      "bbox": [
+        347,
+        906,
+        588,
+        933
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-04",
+      "text": "场，你真是太可爱了！",
+      "quad": [
+        [
+          346,
+          935
+        ],
+        [
+          582,
+          935
+        ],
+        [
+          582,
+          963
+        ],
+        [
+          346,
+          963
+        ]
+      ],
+      "bbox": [
+        346,
+        935,
+        583,
+        964
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-05",
+      "text": "让-人-佩-服！",
+      "quad": [
+        [
+          761,
+          1204
+        ],
+        [
+          936,
+          1204
+        ],
+        [
+          936,
+          1239
+        ],
+        [
+          761,
+          1239
+        ]
+      ],
+      "bbox": [
+        761,
+        1204,
+        937,
+        1240
+      ],
+      "direction": "h",
+      "style": "emphasized dialogue"
+    },
+    {
+      "id": "ep06p02-06",
+      "text": "你甚至还想到了带上",
+      "quad": [
+        [
+          871,
+          1314
+        ],
+        [
+          1088,
+          1314
+        ],
+        [
+          1088,
+          1341
+        ],
+        [
+          871,
+          1341
+        ]
+      ],
+      "bbox": [
+        871,
+        1314,
+        1089,
+        1342
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-07",
+      "text": "一瓶魔药，我的衣服",
+      "quad": [
+        [
+          871,
+          1342
+        ],
+        [
+          1088,
+          1342
+        ],
+        [
+          1088,
+          1371
+        ],
+        [
+          871,
+          1371
+        ]
+      ],
+      "bbox": [
+        871,
+        1342,
+        1089,
+        1372
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-08",
+      "text": "和帽子……",
+      "quad": [
+        [
+          916,
+          1372
+        ],
+        [
+          1042,
+          1372
+        ],
+        [
+          1042,
+          1400
+        ],
+        [
+          916,
+          1400
+        ]
+      ],
+      "bbox": [
+        916,
+        1372,
+        1043,
+        1401
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-09",
+      "text": "让我看看你带的",
+      "quad": [
+        [
+          912,
+          1498
+        ],
+        [
+          1083,
+          1498
+        ],
+        [
+          1083,
+          1525
+        ],
+        [
+          912,
+          1525
+        ]
+      ],
+      "bbox": [
+        912,
+        1498,
+        1084,
+        1526
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p02-10",
+      "text": "是哪瓶魔药……",
+      "quad": [
+        [
+          912,
+          1527
+        ],
+        [
+          1083,
+          1527
+        ],
+        [
+          1083,
+          1556
+        ],
+        [
+          912,
+          1556
+        ]
+      ],
+      "bbox": [
+        912,
+        1527,
+        1084,
+        1557
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    }
+  ],
+  "selection": "All ten separate lettering lines in the official translation, including punctuation-only and hyphenated emphasis.",
+  "coordinate_convention": "TL,TR,BR,BL in page pixels; bbox right/bottom exclusive",
+  "source_page": "https://www.peppercarrot.com/cn/webcomic/ep06_The-Potion-Contest.html",
+  "source_image": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/hi-res/cn_Pepper-and-Carrot_by-David-Revoy_E06P02.jpg",
+  "source_text": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/lang/cn/E06P02.svg",
+  "source_translation_credits": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/lang/cn/info.json",
+  "credit": "Art and story by David Revoy. Simplified Chinese translation by Ran Zhuang (庄冉).",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licensing_statement": "https://www.peppercarrot.com/en/license/index.html",
+  "creator_statement": "https://www.davidrevoy.com/article1178/license-update-ai-derivation-prohibited-on-all-my-art-lore-stories-and-comics",
+  "modifications": "Resized official Chinese page. Transcribed and annotated individual printed lines with the publisher's translation SVG and visual inspection.",
+  "sha256": {
+    "page.png": "eb02bb40aa3954ac47215674a3ff65440f6344eae6e2236fe62c38e9428eb68a",
+    "source_image": "fb5c2d105d8f9315a9a93f3bd33227f4456e6603d26389116259e87e88b97ced",
+    "source_text": "933dc095ad286eda457099c1b7a081518e8ff1d94a57bb260cdbc4d59b372257"
+  }
+}

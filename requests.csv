@@ -1,0 +1,16 @@
+﻿page,trial,id,http,model,prompt,crop_pixels_sha256,crop_png_sha256,finish,response_text
+ep06/p04,1,ep06p04-30,200,minicpm-ocr,['Text Recognition:'],800d0008bee8c3d85b4d5078011d307c56ab3a5dc9113d8efa90440947c8f549,cc32e69c458fa9723afebfddaff5f62864fb3dfa42bdaada987de398e6dc79fd,stop,咄
+ep06/p04,1,ep06p04-29,200,minicpm-ocr,['Text Recognition:'],c90d0719796022d5c497c9a7950eed7f60a3f4e0b0056aa98d26b23cc92a8ae2,931b96e08c39c42479e67862ff2f4bbcc04d2413b4804aa262e5d6192f13d464,stop,咄
+ep06/p04,1,ep06p04-28,200,minicpm-ocr,['Text Recognition:'],06e9c6ad7ee751fdd908a559c4b93260f55132a3705e22d5309c6b35ef2a92f0,e954513cd02c4c2906bbbf1f1576b8e18a780b62226894d26d57e1e53ffd4c32,stop,咄
+ep06/p04,2,ep06p04-30,200,minicpm-ocr,['Text Recognition:'],800d0008bee8c3d85b4d5078011d307c56ab3a5dc9113d8efa90440947c8f549,cc32e69c458fa9723afebfddaff5f62864fb3dfa42bdaada987de398e6dc79fd,stop,咄
+ep06/p04,2,ep06p04-29,200,minicpm-ocr,['Text Recognition:'],c90d0719796022d5c497c9a7950eed7f60a3f4e0b0056aa98d26b23cc92a8ae2,931b96e08c39c42479e67862ff2f4bbcc04d2413b4804aa262e5d6192f13d464,stop,咄
+ep06/p04,2,ep06p04-28,200,minicpm-ocr,['Text Recognition:'],06e9c6ad7ee751fdd908a559c4b93260f55132a3705e22d5309c6b35ef2a92f0,e954513cd02c4c2906bbbf1f1576b8e18a780b62226894d26d57e1e53ffd4c32,stop,咄
+ep06/p04,3,ep06p04-30,200,minicpm-ocr,['Text Recognition:'],800d0008bee8c3d85b4d5078011d307c56ab3a5dc9113d8efa90440947c8f549,cc32e69c458fa9723afebfddaff5f62864fb3dfa42bdaada987de398e6dc79fd,stop,咄
+ep06/p04,3,ep06p04-29,200,minicpm-ocr,['Text Recognition:'],c90d0719796022d5c497c9a7950eed7f60a3f4e0b0056aa98d26b23cc92a8ae2,931b96e08c39c42479e67862ff2f4bbcc04d2413b4804aa262e5d6192f13d464,stop,咄
+ep06/p04,3,ep06p04-28,200,minicpm-ocr,['Text Recognition:'],06e9c6ad7ee751fdd908a559c4b93260f55132a3705e22d5309c6b35ef2a92f0,e954513cd02c4c2906bbbf1f1576b8e18a780b62226894d26d57e1e53ffd4c32,stop,咄
+other/E07P05,1,E07P05_L08,200,minicpm-ocr,['Text Recognition:'],deff04675154d81f49cb9b52aba0f64fbc251b7ca2804b53ae1641e1f8bf3c73,31a3b91026343536f028187c1e3ee4041b6b1d68625979efc28404bd9334489e,stop,2015年4月 - www.peppercarrot.com - 绘图与脚本 David Revoy - 翻译 Jing Yan (阎静) - 校对 庄冉
+other/E07P05,2,E07P05_L08,200,minicpm-ocr,['Text Recognition:'],deff04675154d81f49cb9b52aba0f64fbc251b7ca2804b53ae1641e1f8bf3c73,31a3b91026343536f028187c1e3ee4041b6b1d68625979efc28404bd9334489e,stop,2015年4月 - www.peppercarrot.com - 绘图与脚本 David Revoy - 翻译 Jing Yan (阎静) - 校对 庄冉
+other/E07P05,3,E07P05_L08,200,minicpm-ocr,['Text Recognition:'],deff04675154d81f49cb9b52aba0f64fbc251b7ca2804b53ae1641e1f8bf3c73,31a3b91026343536f028187c1e3ee4041b6b1d68625979efc28404bd9334489e,stop,2015年4月 - www.peppercarrot.com - 绘图与脚本 David Revoy - 翻译 Jing Yan (阎静) - 校对 庄冉
+heldout/E12P04,1,e12p04-r02,200,minicpm-ocr,['Text Recognition:'],2931d040a88109cd5dcdd78d1927b0a20dc333a7edd496dab28cb90aa4e92430,55a850c9dde142d440eb9d137e3ac6bebedbced71ce4a14156a74ea55dc5a0bb,stop,呜呼呼呼呼呼
+heldout/E12P04,2,e12p04-r02,200,minicpm-ocr,['Text Recognition:'],2931d040a88109cd5dcdd78d1927b0a20dc333a7edd496dab28cb90aa4e92430,55a850c9dde142d440eb9d137e3ac6bebedbced71ce4a14156a74ea55dc5a0bb,stop,呜呼呼呼呼呼
+heldout/E12P04,3,e12p04-r02,200,minicpm-ocr,['Text Recognition:'],2931d040a88109cd5dcdd78d1927b0a20dc333a7edd496dab28cb90aa4e92430,55a850c9dde142d440eb9d137e3ac6bebedbced71ce4a14156a74ea55dc5a0bb,stop,呜呼呼呼呼呼

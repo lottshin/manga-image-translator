@@ -1,0 +1,143 @@
+{
+  "rounds": 3,
+  "backend": "NVIDIA GeForce RTX 4090",
+  "protocol_sha256": "7cfd55dd32a6ee0b6ab43d91bb9294a1bbd8ad168c8f4de47cf7faef4d047d32",
+  "entry": "MangaTranslator._run_ocr => manga_translator.ocr.dispatch => actual CUDA 48px + real loopback vLLM requests",
+  "scope": "Isolated OCR stage with fixed boxes. Unused application plugins isolated at import. Original recognizers, HTTP and all OCR calls are real.",
+  "per_pass_totals": {
+    "regions": 85,
+    "default_returned": 80,
+    "enabled_returned": 85,
+    "unchanged": 80,
+    "calls": 5,
+    "default_strict": 66,
+    "enabled_strict": 68,
+    "default_content": 78,
+    "enabled_content": 80
+  },
+  "total_enabled_http_requests": 15,
+  "total_default_http_requests": 0,
+  "stable_across_rounds": true,
+  "median_seconds_sum": {
+    "default": 2.324617626145482,
+    "enabled": 2.819786485284567
+  },
+  "pages": [
+    {
+      "page": "ep06/p02",
+      "split": "ep06",
+      "regions": 10,
+      "default_returned": 10,
+      "enabled_returned": 10,
+      "unchanged": 10,
+      "calls": 0,
+      "missing": [],
+      "median_seconds": {
+        "default": 0.20064489543437958,
+        "enabled": 0.19884697534143925
+      },
+      "default_strict": 9,
+      "default_content": 9,
+      "enabled_strict": 9,
+      "enabled_content": 9
+    },
+    {
+      "page": "ep06/p04",
+      "split": "ep06",
+      "regions": 30,
+      "default_returned": 27,
+      "enabled_returned": 30,
+      "unchanged": 27,
+      "calls": 3,
+      "missing": [
+        "ep06p04-28",
+        "ep06p04-29",
+        "ep06p04-30"
+      ],
+      "median_seconds": {
+        "default": 0.3908914439380169,
+        "enabled": 0.6518355756998062
+      },
+      "default_strict": 27,
+      "default_content": 27,
+      "enabled_strict": 27,
+      "enabled_content": 27
+    },
+    {
+      "page": "other/E07P04",
+      "split": "other",
+      "regions": 11,
+      "default_returned": 11,
+      "enabled_returned": 11,
+      "unchanged": 11,
+      "calls": 0,
+      "missing": [],
+      "median_seconds": {
+        "default": 0.21203080378472805,
+        "enabled": 0.2003893069922924
+      },
+      "default_strict": 5,
+      "default_content": 11,
+      "enabled_strict": 5,
+      "enabled_content": 11
+    },
+    {
+      "page": "other/E07P05",
+      "split": "other",
+      "regions": 10,
+      "default_returned": 9,
+      "enabled_returned": 10,
+      "unchanged": 9,
+      "calls": 1,
+      "missing": [
+        "E07P05_L08"
+      ],
+      "median_seconds": {
+        "default": 0.9883659295737743,
+        "enabled": 1.1441672518849373
+      },
+      "default_strict": 5,
+      "default_content": 8,
+      "enabled_strict": 6,
+      "enabled_content": 9
+    },
+    {
+      "page": "heldout/E12P03",
+      "split": "heldout",
+      "regions": 11,
+      "default_returned": 11,
+      "enabled_returned": 11,
+      "unchanged": 11,
+      "calls": 0,
+      "missing": [],
+      "median_seconds": {
+        "default": 0.353788785636425,
+        "enabled": 0.35163285210728645
+      },
+      "default_strict": 10,
+      "default_content": 11,
+      "enabled_strict": 10,
+      "enabled_content": 11
+    },
+    {
+      "page": "heldout/E12P04",
+      "split": "heldout",
+      "regions": 13,
+      "default_returned": 12,
+      "enabled_returned": 13,
+      "unchanged": 12,
+      "calls": 1,
+      "missing": [
+        "e12p04-r02"
+      ],
+      "median_seconds": {
+        "default": 0.1788957677781582,
+        "enabled": 0.2729145232588053
+      },
+      "default_strict": 10,
+      "default_content": 12,
+      "enabled_strict": 11,
+      "enabled_content": 13
+    }
+  ]
+}

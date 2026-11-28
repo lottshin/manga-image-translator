@@ -1,0 +1,294 @@
+{
+  "page_id": "E12P03",
+  "episode": 12,
+  "page": 3,
+  "image": "page.png",
+  "source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/hi-res/cn_Pepper-and-Carrot_by-David-Revoy_E12P03.jpg",
+  "text_source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/lang/cn/E12P03.svg",
+  "credits_source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/lang/cn/info.json",
+  "author": "David Revoy",
+  "work": "Pepper & Carrot, episode 12, Autumn Clearout",
+  "translator": "Ran Zhuang",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "selection": "Two consecutive narrative pages in episode 12 after the setup, chosen using only the official Chinese text source and image, before OCR inference. All legible dialogue, narration, punctuation-only exclamations and sound effects are annotated.",
+  "exclusions": "No legible text was excluded.",
+  "source_size": [
+    2481,
+    3503
+  ],
+  "size": [
+    1200,
+    1694
+  ],
+  "resize": "Lanczos, long edge 1694. Coordinates are pixel locations in page.png ordered TL/TR/BR/BL.",
+  "source_sha256": "ec15f0bb6c886df2b249233c0ed67d09eed972969da34dc94e889cb0ba2c06da",
+  "source_svg_sha256": "3976cdd53bfeb6f503c6e62fc87167ad976b4834efffd525ba29f29999052799",
+  "page_sha256": "29b78780b317210bb9efa68a1b137cf50d6a7fc0fd188b4f7d779e985d692a0c",
+  "regions": [
+    {
+      "id": "e12p03-r01",
+      "text": "“特别要说不许使用魔法。一个真正的浑沌女",
+      "quad": [
+        [
+          700,
+          91
+        ],
+        [
+          1127,
+          91
+        ],
+        [
+          1127,
+          118
+        ],
+        [
+          700,
+          118
+        ]
+      ],
+      "direction": "h",
+      "style": "narration"
+    },
+    {
+      "id": "e12p03-r02",
+      "text": "巫是不会用魔法来做这些日常家务的。”",
+      "quad": [
+        [
+          711,
+          119
+        ],
+        [
+          1094,
+          119
+        ],
+        [
+          1094,
+          145
+        ],
+        [
+          711,
+          145
+        ]
+      ],
+      "direction": "h",
+      "style": "narration"
+    },
+    {
+      "id": "e12p03-r03",
+      "text": "啊～～!",
+      "quad": [
+        [
+          112,
+          639
+        ],
+        [
+          194,
+          639
+        ],
+        [
+          194,
+          680
+        ],
+        [
+          112,
+          680
+        ]
+      ],
+      "direction": "h",
+      "style": "expressive"
+    },
+    {
+      "id": "e12p03-r04",
+      "text": "萝卜头！",
+      "quad": [
+        [
+          841,
+          475
+        ],
+        [
+          931,
+          475
+        ],
+        [
+          931,
+          507
+        ],
+        [
+          841,
+          507
+        ]
+      ],
+      "direction": "h",
+      "style": "bold"
+    },
+    {
+      "id": "e12p03-r05",
+      "text": "浑沌魔法第七部：",
+      "quad": [
+        [
+          899,
+          528
+        ],
+        [
+          1068,
+          528
+        ],
+        [
+          1068,
+          555
+        ],
+        [
+          899,
+          555
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p03-r06",
+      "text": "引力场…",
+      "quad": [
+        [
+          944,
+          557
+        ],
+        [
+          1031,
+          557
+        ],
+        [
+          1031,
+          582
+        ],
+        [
+          944,
+          582
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p03-r07",
+      "text": "…立刻拿来！",
+      "quad": [
+        [
+          921,
+          583
+        ],
+        [
+          1046,
+          583
+        ],
+        [
+          1046,
+          609
+        ],
+        [
+          921,
+          609
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p03-r08",
+      "text": "我这就让她这个老太婆看看",
+      "quad": [
+        [
+          716,
+          1016
+        ],
+        [
+          979,
+          1016
+        ],
+        [
+          979,
+          1042
+        ],
+        [
+          716,
+          1042
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p03-r09",
+      "text": "什么是真正的浑沌女巫！",
+      "quad": [
+        [
+          727,
+          1043
+        ],
+        [
+          962,
+          1043
+        ],
+        [
+          962,
+          1068
+        ],
+        [
+          727,
+          1068
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p03-r10",
+      "text": "哒哒",
+      "quad": [
+        [
+          945,
+          1560
+        ],
+        [
+          1011,
+          1537
+        ],
+        [
+          1023,
+          1572
+        ],
+        [
+          957,
+          1595
+        ]
+      ],
+      "direction": "h",
+      "style": "sound-green"
+    },
+    {
+      "id": "e12p03-r11",
+      "text": "哒哒",
+      "quad": [
+        [
+          1054,
+          1546
+        ],
+        [
+          1122,
+          1525
+        ],
+        [
+          1132,
+          1558
+        ],
+        [
+          1064,
+          1579
+        ]
+      ],
+      "direction": "h",
+      "style": "sound-green"
+    }
+  ]
+}

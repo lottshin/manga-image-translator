@@ -1,0 +1,342 @@
+{
+  "page_id": "E12P04",
+  "episode": 12,
+  "page": 4,
+  "image": "page.png",
+  "source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/hi-res/cn_Pepper-and-Carrot_by-David-Revoy_E12P04.jpg",
+  "text_source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/lang/cn/E12P04.svg",
+  "credits_source": "https://www.peppercarrot.com/0_sources/ep12_Autumn-Clearout/lang/cn/info.json",
+  "author": "David Revoy",
+  "work": "Pepper & Carrot, episode 12, Autumn Clearout",
+  "translator": "Ran Zhuang",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "selection": "Two consecutive narrative pages in episode 12 after the setup, chosen using only the official Chinese text source and image, before OCR inference. All legible dialogue, narration, punctuation-only exclamations and sound effects are annotated.",
+  "exclusions": "No legible text was excluded.",
+  "source_size": [
+    2481,
+    3503
+  ],
+  "size": [
+    1200,
+    1694
+  ],
+  "resize": "Lanczos, long edge 1694. Coordinates are pixel locations in page.png ordered TL/TR/BR/BL.",
+  "source_sha256": "b205be47172e14bd8c9faf484ebb1b6a3c163e326ca2723e0c01c2aebf4b79a0",
+  "source_svg_sha256": "3b135eb5a2bed38239eaca22ae3fb25313f7f2282feb388c86be99ff87bdba3b",
+  "page_sha256": "ffbaf4d9a7c7e75b25b341995eb652646a8c4bc5ef47e752b30b90d153cee9e0",
+  "regions": [
+    {
+      "id": "e12p04-r01",
+      "text": "暗黑漩涡！",
+      "quad": [
+        [
+          990,
+          78
+        ],
+        [
+          1110,
+          78
+        ],
+        [
+          1110,
+          108
+        ],
+        [
+          990,
+          108
+        ]
+      ],
+      "direction": "h",
+      "style": "reversed"
+    },
+    {
+      "id": "e12p04-r02",
+      "text": "呜呼呼呼呼呼",
+      "quad": [
+        [
+          295,
+          410
+        ],
+        [
+          565,
+          354
+        ],
+        [
+          523,
+          446
+        ],
+        [
+          254,
+          501
+        ]
+      ],
+      "direction": "h",
+      "style": "sound-skew"
+    },
+    {
+      "id": "e12p04-r03",
+      "text": "…浑沌黑洞？！",
+      "quad": [
+        [
+          520,
+          1130
+        ],
+        [
+          668,
+          1130
+        ],
+        [
+          668,
+          1156
+        ],
+        [
+          520,
+          1156
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r04",
+      "text": "?!",
+      "quad": [
+        [
+          574,
+          1264
+        ],
+        [
+          610,
+          1264
+        ],
+        [
+          610,
+          1314
+        ],
+        [
+          574,
+          1314
+        ]
+      ],
+      "direction": "h",
+      "style": "expressive"
+    },
+    {
+      "id": "e12p04-r05",
+      "text": "…你真是如此理解",
+      "quad": [
+        [
+          947,
+          1235
+        ],
+        [
+          1124,
+          1235
+        ],
+        [
+          1124,
+          1261
+        ],
+        [
+          947,
+          1261
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r06",
+      "text": "“不许使用魔法”",
+      "quad": [
+        [
+          958,
+          1262
+        ],
+        [
+          1113,
+          1262
+        ],
+        [
+          1113,
+          1288
+        ],
+        [
+          958,
+          1288
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r07",
+      "text": "的意思的？",
+      "quad": [
+        [
+          979,
+          1290
+        ],
+        [
+          1086,
+          1290
+        ],
+        [
+          1086,
+          1316
+        ],
+        [
+          979,
+          1316
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r08",
+      "text": "…呃…您不是",
+      "quad": [
+        [
+          99,
+          1431
+        ],
+        [
+          231,
+          1431
+        ],
+        [
+          231,
+          1456
+        ],
+        [
+          99,
+          1456
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r09",
+      "text": "应该在市集上吗？",
+      "quad": [
+        [
+          78,
+          1458
+        ],
+        [
+          248,
+          1458
+        ],
+        [
+          248,
+          1484
+        ],
+        [
+          78,
+          1484
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r10",
+      "text": "当然不是啦！",
+      "quad": [
+        [
+          965,
+          1484
+        ],
+        [
+          1090,
+          1484
+        ],
+        [
+          1090,
+          1510
+        ],
+        [
+          965,
+          1510
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r11",
+      "text": "幸亏我没去，",
+      "quad": [
+        [
+          966,
+          1541
+        ],
+        [
+          1084,
+          1541
+        ],
+        [
+          1084,
+          1567
+        ],
+        [
+          966,
+          1567
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r12",
+      "text": "我就知道不能",
+      "quad": [
+        [
+          966,
+          1568
+        ],
+        [
+          1099,
+          1568
+        ],
+        [
+          1099,
+          1594
+        ],
+        [
+          966,
+          1594
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "e12p04-r13",
+      "text": "一刻不盯着你！",
+      "quad": [
+        [
+          956,
+          1595
+        ],
+        [
+          1103,
+          1595
+        ],
+        [
+          1103,
+          1621
+        ],
+        [
+          956,
+          1621
+        ]
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    }
+  ]
+}

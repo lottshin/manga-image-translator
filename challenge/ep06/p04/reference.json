@@ -1,0 +1,927 @@
+{
+  "page": "page.png",
+  "size": [
+    1200,
+    1694
+  ],
+  "title": "Pepper & Carrot, 第6集《魔药大赛》第4页",
+  "regions": [
+    {
+      "id": "ep06p04-01",
+      "text": "来自科技联盟大国，",
+      "quad": [
+        [
+          97,
+          82
+        ],
+        [
+          298,
+          82
+        ],
+        [
+          298,
+          110
+        ],
+        [
+          97,
+          110
+        ]
+      ],
+      "bbox": [
+        97,
+        82,
+        299,
+        111
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-02",
+      "text": "我们有幸迎来乐天",
+      "quad": [
+        [
+          97,
+          112
+        ],
+        [
+          291,
+          112
+        ],
+        [
+          291,
+          140
+        ],
+        [
+          97,
+          140
+        ]
+      ],
+      "bbox": [
+        97,
+        112,
+        292,
+        141
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-03",
+      "text": "且技艺精湛的",
+      "quad": [
+        [
+          97,
+          141
+        ],
+        [
+          246,
+          141
+        ],
+        [
+          246,
+          169
+        ],
+        [
+          97,
+          169
+        ]
+      ],
+      "bbox": [
+        97,
+        141,
+        247,
+        170
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-04",
+      "text": "香菜叶！",
+      "quad": [
+        [
+          134,
+          172
+        ],
+        [
+          246,
+          172
+        ],
+        [
+          246,
+          210
+        ],
+        [
+          134,
+          210
+        ]
+      ],
+      "bbox": [
+        134,
+        172,
+        247,
+        211
+      ],
+      "direction": "h",
+      "style": "display name"
+    },
+    {
+      "id": "ep06p04-05",
+      "text": "…也不要忘记我们",
+      "quad": [
+        [
+          397,
+          82
+        ],
+        [
+          593,
+          82
+        ],
+        [
+          593,
+          110
+        ],
+        [
+          397,
+          110
+        ]
+      ],
+      "bbox": [
+        397,
+        82,
+        594,
+        111
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-06",
+      "text": "本国的选手，来自",
+      "quad": [
+        [
+          397,
+          112
+        ],
+        [
+          593,
+          112
+        ],
+        [
+          593,
+          140
+        ],
+        [
+          397,
+          140
+        ]
+      ],
+      "bbox": [
+        397,
+        112,
+        594,
+        141
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-07",
+      "text": "科魔那本土的魔女",
+      "quad": [
+        [
+          397,
+          141
+        ],
+        [
+          592,
+          141
+        ],
+        [
+          592,
+          169
+        ],
+        [
+          397,
+          169
+        ]
+      ],
+      "bbox": [
+        397,
+        141,
+        593,
+        170
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-08",
+      "text": "藏红花！",
+      "quad": [
+        [
+          443,
+          172
+        ],
+        [
+          551,
+          172
+        ],
+        [
+          551,
+          210
+        ],
+        [
+          443,
+          210
+        ]
+      ],
+      "bbox": [
+        443,
+        172,
+        552,
+        211
+      ],
+      "direction": "h",
+      "style": "display name"
+    },
+    {
+      "id": "ep06p04-09",
+      "text": "…第三位向大家介绍的",
+      "quad": [
+        [
+          601,
+          82
+        ],
+        [
+          841,
+          82
+        ],
+        [
+          841,
+          110
+        ],
+        [
+          601,
+          110
+        ]
+      ],
+      "bbox": [
+        601,
+        82,
+        842,
+        111
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-10",
+      "text": "参赛者是来自",
+      "quad": [
+        [
+          647,
+          112
+        ],
+        [
+          796,
+          112
+        ],
+        [
+          796,
+          140
+        ],
+        [
+          647,
+          140
+        ]
+      ],
+      "bbox": [
+        647,
+        112,
+        797,
+        141
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-11",
+      "text": "于月落之国的",
+      "quad": [
+        [
+          647,
+          141
+        ],
+        [
+          796,
+          141
+        ],
+        [
+          796,
+          169
+        ],
+        [
+          647,
+          169
+        ]
+      ],
+      "bbox": [
+        647,
+        141,
+        797,
+        170
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-12",
+      "text": "七味粉！",
+      "quad": [
+        [
+          671,
+          172
+        ],
+        [
+          781,
+          172
+        ],
+        [
+          781,
+          210
+        ],
+        [
+          671,
+          210
+        ]
+      ],
+      "bbox": [
+        671,
+        172,
+        782,
+        211
+      ],
+      "direction": "h",
+      "style": "display name"
+    },
+    {
+      "id": "ep06p04-13",
+      "text": "…最后，我们的最后一位",
+      "quad": [
+        [
+          872,
+          82
+        ],
+        [
+          1136,
+          82
+        ],
+        [
+          1136,
+          110
+        ],
+        [
+          872,
+          110
+        ]
+      ],
+      "bbox": [
+        872,
+        82,
+        1137,
+        111
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-14",
+      "text": "参赛者是来自于",
+      "quad": [
+        [
+          918,
+          112
+        ],
+        [
+          1090,
+          112
+        ],
+        [
+          1090,
+          140
+        ],
+        [
+          918,
+          140
+        ]
+      ],
+      "bbox": [
+        918,
+        112,
+        1091,
+        141
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-15",
+      "text": "松鼠尾森林的",
+      "quad": [
+        [
+          929,
+          141
+        ],
+        [
+          1079,
+          141
+        ],
+        [
+          1079,
+          169
+        ],
+        [
+          929,
+          169
+        ]
+      ],
+      "bbox": [
+        929,
+        141,
+        1080,
+        170
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-16",
+      "text": "小辣椒！",
+      "quad": [
+        [
+          956,
+          172
+        ],
+        [
+          1064,
+          172
+        ],
+        [
+          1064,
+          210
+        ],
+        [
+          956,
+          210
+        ]
+      ],
+      "bbox": [
+        956,
+        172,
+        1065,
+        211
+      ],
+      "direction": "h",
+      "style": "display name"
+    },
+    {
+      "id": "ep06p04-17",
+      "text": "比赛开始！",
+      "quad": [
+        [
+          136,
+          798
+        ],
+        [
+          256,
+          798
+        ],
+        [
+          256,
+          827
+        ],
+        [
+          136,
+          827
+        ]
+      ],
+      "bbox": [
+        136,
+        798,
+        257,
+        828
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-18",
+      "text": "比分由观众掌声",
+      "quad": [
+        [
+          330,
+          868
+        ],
+        [
+          500,
+          868
+        ],
+        [
+          500,
+          896
+        ],
+        [
+          330,
+          896
+        ]
+      ],
+      "bbox": [
+        330,
+        868,
+        501,
+        897
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-19",
+      "text": "热烈程度而定！",
+      "quad": [
+        [
+          330,
+          898
+        ],
+        [
+          500,
+          898
+        ],
+        [
+          500,
+          927
+        ],
+        [
+          330,
+          927
+        ]
+      ],
+      "bbox": [
+        330,
+        898,
+        501,
+        928
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-20",
+      "text": "首先，请香菜叶做",
+      "quad": [
+        [
+          167,
+          1043
+        ],
+        [
+          361,
+          1043
+        ],
+        [
+          361,
+          1071
+        ],
+        [
+          167,
+          1071
+        ]
+      ],
+      "bbox": [
+        167,
+        1043,
+        362,
+        1072
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-21",
+      "text": "她的魔药展示",
+      "quad": [
+        [
+          189,
+          1073
+        ],
+        [
+          336,
+          1073
+        ],
+        [
+          336,
+          1101
+        ],
+        [
+          189,
+          1101
+        ]
+      ],
+      "bbox": [
+        189,
+        1073,
+        337,
+        1102
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-22",
+      "text": "女士们，",
+      "quad": [
+        [
+          342,
+          1186
+        ],
+        [
+          425,
+          1186
+        ],
+        [
+          425,
+          1214
+        ],
+        [
+          342,
+          1214
+        ]
+      ],
+      "bbox": [
+        342,
+        1186,
+        426,
+        1215
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-23",
+      "text": "先生们…",
+      "quad": [
+        [
+          342,
+          1215
+        ],
+        [
+          439,
+          1215
+        ],
+        [
+          439,
+          1244
+        ],
+        [
+          342,
+          1244
+        ]
+      ],
+      "bbox": [
+        342,
+        1215,
+        440,
+        1245
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-24",
+      "text": "…无需再惧怕死亡，",
+      "quad": [
+        [
+          481,
+          1066
+        ],
+        [
+          682,
+          1066
+        ],
+        [
+          682,
+          1093
+        ],
+        [
+          481,
+          1093
+        ]
+      ],
+      "bbox": [
+        481,
+        1066,
+        683,
+        1094
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-25",
+      "text": "只要有了…",
+      "quad": [
+        [
+          529,
+          1095
+        ],
+        [
+          648,
+          1095
+        ],
+        [
+          648,
+          1122
+        ],
+        [
+          529,
+          1122
+        ]
+      ],
+      "bbox": [
+        529,
+        1095,
+        649,
+        1123
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-26",
+      "text": "…我的魔药",
+      "quad": [
+        [
+          860,
+          1036
+        ],
+        [
+          984,
+          1036
+        ],
+        [
+          984,
+          1064
+        ],
+        [
+          860,
+          1064
+        ]
+      ],
+      "bbox": [
+        860,
+        1036,
+        985,
+        1065
+      ],
+      "direction": "h",
+      "style": "dialogue"
+    },
+    {
+      "id": "ep06p04-27",
+      "text": "行尸走肉！",
+      "quad": [
+        [
+          868,
+          1069
+        ],
+        [
+          991,
+          1069
+        ],
+        [
+          991,
+          1114
+        ],
+        [
+          868,
+          1114
+        ]
+      ],
+      "bbox": [
+        868,
+        1069,
+        992,
+        1115
+      ],
+      "direction": "h",
+      "style": "bold display lettering"
+    },
+    {
+      "id": "ep06p04-28",
+      "text": "啪",
+      "quad": [
+        [
+          719,
+          1536
+        ],
+        [
+          741,
+          1523
+        ],
+        [
+          741,
+          1578
+        ],
+        [
+          719,
+          1588
+        ]
+      ],
+      "bbox": [
+        719,
+        1523,
+        742,
+        1589
+      ],
+      "direction": "h",
+      "style": "slanted outlined sound effect"
+    },
+    {
+      "id": "ep06p04-29",
+      "text": "啪",
+      "quad": [
+        [
+          902,
+          1554
+        ],
+        [
+          922,
+          1543
+        ],
+        [
+          922,
+          1587
+        ],
+        [
+          902,
+          1598
+        ]
+      ],
+      "bbox": [
+        902,
+        1543,
+        923,
+        1599
+      ],
+      "direction": "h",
+      "style": "slanted outlined sound effect"
+    },
+    {
+      "id": "ep06p04-30",
+      "text": "啪",
+      "quad": [
+        [
+          1112,
+          1570
+        ],
+        [
+          1132,
+          1557
+        ],
+        [
+          1132,
+          1602
+        ],
+        [
+          1112,
+          1612
+        ]
+      ],
+      "bbox": [
+        1112,
+        1557,
+        1133,
+        1613
+      ],
+      "direction": "h",
+      "style": "slanted outlined sound effect"
+    }
+  ],
+  "selection": "All 27 non-repeated lines. Three samples (leftmost, lower median by x, rightmost) of the same slanted, outlined single-character sound effect printed 14 times in the final panel; sampling avoids overweighting a repeated glyph.",
+  "coordinate_convention": "TL,TR,BR,BL in page pixels; bbox right/bottom exclusive",
+  "source_page": "https://www.peppercarrot.com/cn/webcomic/ep06_The-Potion-Contest.html",
+  "source_image": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/hi-res/cn_Pepper-and-Carrot_by-David-Revoy_E06P04.jpg",
+  "source_text": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/lang/cn/E06P04.svg",
+  "source_translation_credits": "https://www.peppercarrot.com/0_sources/ep06_The-Potion-Contest/lang/cn/info.json",
+  "credit": "Art and story by David Revoy. Simplified Chinese translation by Ran Zhuang (庄冉).",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "licensing_statement": "https://www.peppercarrot.com/en/license/index.html",
+  "creator_statement": "https://www.davidrevoy.com/article1178/license-update-ai-derivation-prohibited-on-all-my-art-lore-stories-and-comics",
+  "modifications": "Resized official Chinese page. Transcribed and annotated individual printed lines with the publisher's translation SVG and visual inspection.",
+  "sha256": {
+    "page.png": "e77d09503464119f0f36fdfab6616eff5b99856f4c3e067b1805c7bd3bdf6ba7",
+    "source_image": "cbea1d33c5026fed4c8efe8bcda9e7e6ab05618f2139d9a6415dddd988d2a44d",
+    "source_text": "1049d73159c73786f86789366efd3f0f2a4aed8c33616890b4f03352b11a294e"
+  }
+}
